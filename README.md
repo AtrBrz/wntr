@@ -16,14 +16,6 @@ C/C0 comparison for the three source concentrations.
 Spatial distribution at t = 2 h, source = 100 mg/L.
 
 [Open full image](./network_map.png)
-
-
-<p align="center">
-  <a href="./network_map.png">
-    <img src="./network_map.png" width="75%" alt="Net1 Contaminant Distribution Map">
-  </a>
-</p>
-
 ## Overview
 
 This project simulates contaminant propagation in the **EPANET Net1 water distribution network** using the Water Network Tool for Resilience (WNTR) and EPANET water quality simulation engine.
