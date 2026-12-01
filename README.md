@@ -1,8 +1,8 @@
-# EPANET Net1 – Gaussian Contaminant Injection Simulation
+## EPANET Net1 – Gaussian Contaminant Injection Simulation
 
 ## Overview
 
-This project simulates contaminant propagation in the **EPANET Net1 water distribution network** using the Water Network Tool for Resilience (WNTR) and the EPANET water quality simulation engine.
+This project simulates contaminant propagation in the EPANET Net1 water distribution network using the Water Network Tool for Resilience (WNTR) and the EPANET water quality simulation engine.
 
 A time-dependent Gaussian contaminant injection is introduced at reservoir Node 9 to investigate contaminant transport throughout the network.
 
@@ -156,25 +156,10 @@ wntr/
 ├── main.py
 ├── Net1.inp
 ├── requirements.txt
+├── LICENSE
 └── outputs/
     ├── concentration_profiles.png
     ├── normalized_profiles.png
     ├── network_map.png
     ├── concentration_data.csv
     └── peak_comparison.csv
-## Future Work
-
-- Investigate different contaminant injection locations.
-- Evaluate the influence of injection duration and intensity.
-- Analyze contaminant propagation under different hydraulic conditions.
-- Develop machine learning models for contaminant detection and prediction.
-
-## License
-
-This project is intended for research and academic purposes.
-
----
-
-<p align="center">
-  <strong>EPANET Net1 | Water Quality Simulation | Contaminant Transport Analysis</strong>
-</p>
