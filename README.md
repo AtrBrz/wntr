@@ -1,4 +1,4 @@
-## EPANET Net1 – Gaussian Contaminant Injection Simulation
+# EPANET Net1 – Gaussian Contaminant Injection Simulation
 
 ## Overview
 
@@ -142,8 +142,6 @@ Spatial distribution of contaminant concentration across the Net1 network at 2 h
 
 | File | Description |
 |:---|:---|
-| `concentration_data.csv` | Concentration measurements for all scenarios |
-| `peak_comparison.csv` | Maximum concentration at each monitoring node |
 | `concentration_profiles.png` | Contaminant concentration profiles |
 | `normalized_profiles.png` | Normalized concentration profiles |
 | `network_map.png` | Spatial contaminant distribution map |
@@ -160,6 +158,4 @@ wntr/
 └── outputs/
     ├── concentration_profiles.png
     ├── normalized_profiles.png
-    ├── network_map.png
-    ├── concentration_data.csv
-    └── peak_comparison.csv
+    └── network_map.png
