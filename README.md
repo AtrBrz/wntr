@@ -2,8 +2,6 @@
 
 ## Results and Visualizations
 
-## Results and Visualizations
-
 ### 1. Contaminant Concentration Profiles
 Concentration over time at five monitoring nodes under three injection scenarios.
 
@@ -18,10 +16,7 @@ C/C0 comparison for the three source concentrations.
 Spatial distribution at t = 2 h, source = 100 mg/L.
 
 [Open full image](./network_map.png)
-### 3. Network Contamination Map
-Spatial distribution at t = 2 h, source = 100 mg/L.
 
-[Open full image](./network_map.png)
 
 <p align="center">
   <a href="./network_map.png">
