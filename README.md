@@ -152,18 +152,26 @@ Spatial distribution of contaminant concentration across the Net1 network at 2 h
 
 ```text
 wntr/
-|
-|-- README.md
-|-- main.py
-|-- Net1.inp
-|-- requirements.txt
-|
-|-- outputs/
-    |-- concentration_profiles.png
-    |-- normalized_profiles.png
-    |-- network_map.png
-    |-- concentration_data.csv
-    |-- peak_comparison.csv
+├── README.md
+├── main.py
+├── Net1.inp
+├── requirements.txt
+└── outputs/
+    ├── concentration_profiles.png
+    ├── normalized_profiles.png
+    ├── network_map.png
+    ├── concentration_data.csv
+    └── peak_comparison.csv
+## Future Work
+
+- Investigate different contaminant injection locations.
+- Evaluate the influence of injection duration and intensity.
+- Analyze contaminant propagation under different hydraulic conditions.
+- Develop machine learning models for contaminant detection and prediction.
+
+## License
+
+This project is intended for research and academic purposes.
 
 ---
 
