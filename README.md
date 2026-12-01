@@ -1,16 +1,16 @@
 # EPANET Net1 – Gaussian Contaminant Injection Simulation
 
 <p align="center">
-  <strong>Contaminant Transport and Water Quality Analysis Using WNTR and EPANET</strong>
+  <img src="./concentration_profiles.png" width="90%" alt="Contaminant Concentration Profiles">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" alt="Python">
-  <img src="https://img.shields.io/badge/EPANET-Water%20Quality-orange" alt="EPANET">
-  <img src="https://img.shields.io/badge/WNTR-Simulation-green" alt="WNTR">
-  <img src="https://img.shields.io/badge/Research-Academic-purple" alt="Research">
+  <img src="./normalized_profiles.png" width="90%" alt="Normalized Concentration Profiles">
 </p>
 
+<p align="center">
+  <img src="./network_map.png" width="75%" alt="Net1 Contaminant Distribution Map">
+</p>
 ---
 
 ## Overview
