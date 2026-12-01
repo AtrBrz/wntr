@@ -137,25 +137,22 @@ This allows comparison of contaminant propagation independently of the source co
 
 Concentration variations over time at five monitoring nodes under three different injection scenarios.
 
-<p align="center">
-  <img src="outputs/concentration_profiles.png" width="90%" alt="Contaminant Concentration Profiles">
-</p>
+\<p align="center">   \<img src="./concentration_profiles.png" width="90%" alt="Contaminant Concentration Profiles"> \</p>
 
 ### 2. Normalized Concentration Profiles
 
 Comparison of normalized concentration (C/C0) for the three source concentration scenarios.
 
-<p align="center">
-  <img src="outputs/normalized_profiles.png" width="90%" alt="Normalized Concentration Profiles">
-</p>
+\<p align="center">
+&#x20; \<img src="./normalized_profiles.png" width="90%" alt="Normalized Concentration Profiles">
+\</p>
 
 ### 3. Network Contamination Map
 
 Spatial distribution of contaminant concentration across the Net1 network at 2 hours, considering a source concentration of 100 mg/L.
 
-<p align="center">
-  <img src="outputs/network_map.png" width="75%" alt="Net1 Contaminant Distribution Map">
-</p>
+\<p align="center">   \<img src="./network_map.png" width="75%" alt="Net1 Contaminant Distribution Map"> \</p>
+
 
 ## Generated Data
 
