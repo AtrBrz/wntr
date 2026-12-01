@@ -2,28 +2,22 @@
 
 ## Results and Visualizations
 
+## Results and Visualizations
+
 ### 1. Contaminant Concentration Profiles
 Concentration over time at five monitoring nodes under three injection scenarios.
 
 [Open full image](./concentration_profiles.png)
-
-<p align="center">
-  <a href="./concentration_profiles.png">
-    <img src="./concentration_profiles.png" width="90%" alt="Contaminant Concentration Profiles">
-  </a>
-</p>
 
 ### 2. Normalized Concentration Profiles
 C/C0 comparison for the three source concentrations.
 
 [Open full image](./normalized_profiles.png)
 
-<p align="center">
-  <a href="./normalized_profiles.png">
-    <img src="./normalized_profiles.png" width="90%" alt="Normalized Concentration Profiles">
-  </a>
-</p>
+### 3. Network Contamination Map
+Spatial distribution at t = 2 h, source = 100 mg/L.
 
+[Open full image](./network_map.png)
 ### 3. Network Contamination Map
 Spatial distribution at t = 2 h, source = 100 mg/L.
 
