@@ -1,28 +1,12 @@
 # EPANET Net1 – Gaussian Contaminant Injection Simulation
 
-## Results and Visualizations
-
-### 1. Contaminant Concentration Profiles
-Concentration over time at five monitoring nodes under three injection scenarios.
-
-[Open full image](./concentration_profiles.png)
-
-### 2. Normalized Concentration Profiles
-C/C0 comparison for the three source concentrations.
-
-[Open full image](./normalized_profiles.png)
-
-### 3. Network Contamination Map
-Spatial distribution at t = 2 h, source = 100 mg/L.
-
-[Open full image](./network_map.png)
 ## Overview
 
-This project simulates contaminant propagation in the **EPANET Net1 water distribution network** using the Water Network Tool for Resilience (WNTR) and EPANET water quality simulation engine.
+This project simulates contaminant propagation in the **EPANET Net1 water distribution network** using the Water Network Tool for Resilience (WNTR) and the EPANET water quality simulation engine.
 
 A time-dependent Gaussian contaminant injection is introduced at reservoir Node 9 to investigate contaminant transport throughout the network.
 
-Three different source concentration scenarios (50, 100, and 200 mg/L) are evaluated over a 10-hour simulation period.
+Three source concentration scenarios (50, 100, and 200 mg/L) are evaluated over a 10-hour simulation period.
 
 The project analyzes concentration variations at selected monitoring nodes, compares normalized concentration profiles, and visualizes the spatial distribution of the contaminant throughout the network.
 
@@ -74,16 +58,16 @@ The Net1 network is loaded using WNTR and simulated using the EPANET water quali
 
 A Gaussian function is used to model the time-dependent contaminant injection:
 
-\[
+$$
 C(t)=C_0 \exp\left(-\frac{(t-\mu)^2}{2\sigma^2}\right)
-\]
+$$
 
 Where:
 
-- \(C_0\): Maximum source concentration.
-- \(\mu\): Injection peak time (2 hours).
-- \(\sigma\): Standard deviation (0.4 hours).
-- \(t\): Simulation time.
+- $C_0$: Maximum source concentration.
+- $\mu$: Injection peak time (2 hours).
+- $\sigma$: Standard deviation (0.4 hours).
+- $t$: Simulation time.
 
 The Gaussian injection pattern is normalized between 0 and 1 and applied as a source pattern at Node 9.
 
@@ -111,9 +95,9 @@ The EPANET simulator is executed through WNTR. Contaminant concentrations are ex
 
 Normalized concentration is calculated as:
 
-\[
+$$
 C_{norm}(t)=\frac{C(t)}{C_0}
-\]
+$$
 
 This allows comparison of contaminant propagation independently of the source concentration magnitude.
 
@@ -140,22 +124,19 @@ This allows comparison of contaminant propagation independently of the source co
 
 Concentration variations over time at five monitoring nodes under three different injection scenarios.
 
-\<p align="center">   \<img src="./concentration_profiles.png" width="90%" alt="Contaminant Concentration Profiles"> \</p>
+[Open full image](./outputs/concentration_profiles.png)
 
 ### 2. Normalized Concentration Profiles
 
 Comparison of normalized concentration (C/C0) for the three source concentration scenarios.
 
-\<p align="center">
-&#x20; \<img src="./normalized_profiles.png" width="90%" alt="Normalized Concentration Profiles">
-\</p>
+[Open full image](./outputs/normalized_profiles.png)
 
 ### 3. Network Contamination Map
 
 Spatial distribution of contaminant concentration across the Net1 network at 2 hours, considering a source concentration of 100 mg/L.
 
-\<p align="center">   \<img src="./network_map.png" width="75%" alt="Net1 Contaminant Distribution Map"> \</p>
-
+[Open full image](./outputs/network_map.png)
 
 ## Generated Data
 
@@ -183,60 +164,6 @@ wntr/
     |-- network_map.png
     |-- concentration_data.csv
     |-- peak_comparison.csv
-```
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/AtrBrz/wntr.git
-```
-
-Navigate to the project directory:
-
-```bash
-cd wntr
-```
-
-Install the required dependencies:
-
-```bash
-pip install wntr numpy pandas matplotlib networkx
-```
-
-## How to Run
-
-Make sure that `Net1.inp` is available in the project directory.
-
-Run the simulation:
-
-```bash
-python main.py
-```
-
-The simulation will generate concentration profiles, normalized concentration profiles, a network contamination map, and CSV datasets.
-
-## Technologies Used
-
-- Python
-- WNTR
-- EPANET
-- NumPy
-- Pandas
-- Matplotlib
-- NetworkX
-
-## Future Work
-
-- Investigate different contaminant injection locations.
-- Evaluate the influence of injection duration and intensity.
-- Analyze contaminant propagation under different hydraulic conditions.
-- Develop machine learning models for contaminant detection and prediction.
-
-## License
-
-This project is intended for research and academic purposes.
 
 ---
 
