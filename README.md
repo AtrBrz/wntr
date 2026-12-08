@@ -19,11 +19,6 @@ The project analyzes concentration variations at selected monitoring nodes, comp
 - [Results and Visualizations](#results-and-visualizations)
 - [Generated Data](#generated-data)
 - [Project Structure](#project-structure)
-- [Installation](#installation)
-- [How to Run](#how-to-run)
-- [Technologies Used](#technologies-used)
-- [Future Work](#future-work)
-- [License](#license)
 
 ## Objectives
 
